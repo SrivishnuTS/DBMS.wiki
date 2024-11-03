@@ -16,7 +16,7 @@ INSERT INTO LibrarySections (section_id, section_name) VALUES
 
 SELECT * FROM LibrarySections;
 
-**OUTPUT**
+## OUTPUT
 ![Online SQL Editor - Google Chrome 03-11-2024 22_16_33](https://github.com/user-attachments/assets/97829e58-ba4a-46ec-99f4-2434f79dff96)
 
 # DISTINCT
@@ -25,7 +25,7 @@ SELECT * FROM LibrarySections;
 
 SELECT DISTINCT section_name FROM LibrarySections;
 
-**OUTPUT**
+## OUTPUT
 ![Online SQL Editor - Google Chrome 03-11-2024 22_21_32](https://github.com/user-attachments/assets/d9d0e350-d0b7-4af1-a404-d8c4d0db17bf)
 
 # ORDER BY
@@ -33,7 +33,7 @@ SELECT DISTINCT section_name FROM LibrarySections;
 ***
 SELECT * FROM LibrarySections ORDER BY section_name ASC;
 
-**OUTPUT**
+## OUTPUT
 ![Online SQL Editor - Google Chrome 03-11-2024 22_27_30](https://github.com/user-attachments/assets/9d1bbd46-5c08-493b-94c1-8dfd478aa313)
 
 # EXPLANATION
