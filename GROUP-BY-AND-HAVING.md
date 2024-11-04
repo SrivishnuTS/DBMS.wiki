@@ -61,23 +61,3 @@ SELECT book_title, SUM(sale_amount) AS total_amount FROM BookSales GROUP BY book
 ***
 GROUP BY organizes rows into groups based on a column, while HAVING filters those groups based on an aggregate condition.
 
-Pages 12
-Find a page…
-[Home](https://github.com/sundara-raghav/2303737724421031-SQL/wiki)
-[CONSTRAINTS](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/CONSTRAINTS)
-[CREATING TABLE](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/CREATING-TABLE)
-[DATE AND DATE FUNCTION](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/DATE-AND-DATE-FUNCTION)
-[DISTINCT AND ORDER BY](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/DISTINCT-AND-ORDER-BY)
-[FORGIEN KEY](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/FORGIEN-KEY)
-[FUNCTIONS IN SQL](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/FUNCTIONS-IN-SQL)
-[GROUP BY AND HAVING](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/GROUP-BY-AND-HAVING)
-[GROUP BY](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/GROUP-BY-AND-HAVING#group-by)
-[HAVING](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/GROUP-BY-AND-HAVING#having)
-[EXPLANATION](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/GROUP-BY-AND-HAVING#explanation)
-[JOINS](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/JOINS)
-[SUBQUIERIES, ALL, ANY AND EXISTS](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/SUBQUIERIES,-ALL,-ANY-AND-EXISTS)
-[VIEW](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/VIEW)
-[WHERE CLAUSE and CONDITIONS](https://github.com/sundara-raghav/2303737724421031-SQL/wiki/WHERE-CLAUSE-and-CONDITIONS)
-Clone this wiki locally
-https://github.com/sundara-raghav/2303737724421031-SQL.wiki.git
-Footer
